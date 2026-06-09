@@ -1,0 +1,8 @@
+{
+  "name": "ShootAR",
+  "description": "Augmented Reality shooter game using device camera and orientation.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
